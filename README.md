@@ -1,0 +1,2 @@
+# natsu-bouken-game
+gannbare
